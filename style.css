@@ -1,3 +1,5 @@
+/* Eric Portfolio - 5-Page Website Styles */
+
 /* Reset */
 * {
   box-sizing: border-box;
@@ -27,7 +29,10 @@ a {
 img {
   max-width: 100%;
 }
-/*  1. HEADER  */
+
+/* ==========================================
+   1. HEADER (stays at the top)
+   ========================================== */
 header {
   position: sticky;
   top: 0;
@@ -54,7 +59,9 @@ nav {
   font-size: 28px;
 }
 
-/* 2. HOME*/
+/* ==========================================
+   2. HOME
+   ========================================== */
 .hero {
   position: relative;
   width: 100%;
@@ -117,7 +124,9 @@ nav {
   object-fit: cover;
 }
 
-/* 3. PROJECT*/
+/* ==========================================
+   3. PROJECT
+   ========================================== */
 #project,
 #contact {
   border-top: 4px solid #000000;
@@ -156,7 +165,9 @@ nav {
   color: #ffffff;
 }
 
-/* 4. CONTACT */
+/* ==========================================
+   4. CONTACT
+   ========================================== */
 .contact {
   display: flex;
   flex-wrap: wrap;
